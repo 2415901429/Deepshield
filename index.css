@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body { background: #000; color: #f5f5f5; color-scheme: dark; }
+.alarm { animation: alarm 1s steps(2, start) infinite; }
+@keyframes alarm { to { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .alarm { animation: none; } }
